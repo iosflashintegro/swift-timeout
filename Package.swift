@@ -11,6 +11,11 @@ let package = Package(
         .library(
             name: "Timeout",
             targets: ["Timeout"]
+        ),
+         .library(
+            name: "Timeout-Dynamic",
+            type: .dynamic,
+            targets: ["Timeout"]
         )
     ],
     targets: [
